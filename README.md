@@ -3,8 +3,7 @@
 A Microsoft-inspired landing page built using HTML and CSS, focusing on clean layout, navigation design, and visual presentation.
 
 ## Live Preview
-
-🌐 [View Live Website](https://muskanrawlani.github.io/microsoft-landing-page/)
+https://muskanrawlani.github.io/microsoft-landing-page/
 
 ## Overview
 
